@@ -39,6 +39,7 @@ class DemoHandler(http.server.BaseHTTPRequestHandler):
                 "status": "ok",
                 "version": VERSION,
                 "environment": ENVIRONMENT,
+                "debug": DEBUG,
             }).encode())
             return
 
@@ -90,7 +91,10 @@ class DemoHandler(http.server.BaseHTTPRequestHandler):
 </head>
 <body>
     <div class="card">
-        <h1>🦐 PRAX Stage Demo</h1>
+        <h1>🦐 PRAX Stage Demo</h1>""" + ("""
+        <div style="background: #fff3e0; border: 1px solid #ff9800; border-radius: 4px; padding: 8px 12px; margin-bottom: 16px; font-size: 0.85em;">
+            ⚠️ DEBUG MODE — verbose logging enabled
+        </div>""" if DEBUG else "") + f"""
         <p>Welcome! This app is running in
             <span class="env-badge env-{ENVIRONMENT}">{ENVIRONMENT}</span>.
         </p>
