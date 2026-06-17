@@ -9,7 +9,7 @@ import os
 import json
 import sys
 
-VERSION = os.environ.get("APP_VERSION", "0.0.0")
+VERSION = os.environ.get("APP_VERSION", "1.1.0")
 ENVIRONMENT = os.environ.get("APP_ENV", "unknown")
 DEBUG = os.environ.get("DEBUG", "").lower() in ("1", "true", "yes")
 PORT = int(os.environ.get("PORT", "8080"))
